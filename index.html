@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NoteFlow — заметки без шума</title>
+  <meta name="description" content="NoteFlow — стильное приложение для заметок с офлайн-режимом, тегами и синхронизацией." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav container">
+      <div class="brand">NoteFlow</div>
+      <a class="btn btn-ghost" href="#download">Скачать</a>
+    </nav>
+    <div class="container hero-content">
+      <p class="eyebrow">Think. Write. Remember.</p>
+      <h1>Заметки в стиле<br />современных музыкальных приложений</h1>
+      <p class="subtitle">
+        Быстро записывай идеи, структурируй их по категориям и тегам,
+        работай локально и синхронизируй, когда удобно.
+      </p>
+      <div class="cta">
+        <a id="download-link" class="btn btn-primary" href="KnowledgeManager_Setup_v1.0.0.exe">Скачать для Windows</a>
+        <a class="btn btn-ghost" href="#features">Что внутри</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="features" class="container cards">
+      <article class="card">
+        <h3>Мгновенный поиск</h3>
+        <p>Поиск по заголовкам, контенту и тегам без задержек.</p>
+      </article>
+      <article class="card">
+        <h3>Оффлайн-first</h3>
+        <p>Все заметки доступны локально даже без интернета.</p>
+      </article>
+      <article class="card">
+        <h3>Синхронизация</h3>
+        <p>Когда сеть появится, изменения аккуратно синхронизируются.</p>
+      </article>
+    </section>
+
+    <section id="download" class="container download">
+      <h2>Установи NoteFlow</h2>
+      <p>Красивый установщик, быстрый старт и тёмная тема по умолчанию.</p>
+      <a class="btn btn-primary" href="KnowledgeManager_Setup_v1.0.0.exe">Скачать инсталлятор (.exe)</a>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>© <span id="year"></span> NoteFlow</p>
+  </footer>
+
+  <script src="./main.js"></script>
+</body>
+</html>

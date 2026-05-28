@@ -1,0 +1,115 @@
+:root {
+  --bg: #0d0f1a;
+  --bg2: #121524;
+  --card: #181c30;
+  --text: #eef0f8;
+  --muted: #8b93b8;
+  --primary: #7c5cfc;
+  --primary-2: #a78bfa;
+  --border: #2a2f45;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Segoe UI", Inter, system-ui, sans-serif;
+  background: radial-gradient(1200px 600px at 20% -10%, #1f2440 0%, var(--bg) 60%);
+  color: var(--text);
+}
+
+.container { width: min(1100px, 92%); margin: 0 auto; }
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 0;
+}
+
+.brand {
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+.hero-content {
+  padding: 70px 0 80px;
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  color: var(--primary-2);
+  font-size: 13px;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(32px, 6vw, 58px);
+  line-height: 1.05;
+}
+
+.subtitle {
+  margin: 20px 0 28px;
+  color: var(--muted);
+  font-size: 18px;
+  max-width: 700px;
+}
+
+.cta { display: flex; gap: 12px; flex-wrap: wrap; }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  border-radius: 12px;
+  padding: 12px 18px;
+  border: 1px solid transparent;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--primary), #6d4fe0);
+  color: #fff;
+}
+.btn-primary:hover { transform: translateY(-1px); filter: brightness(1.07); }
+
+.btn-ghost {
+  border-color: var(--border);
+  color: var(--muted);
+  background: rgba(255, 255, 255, 0.02);
+}
+.btn-ghost:hover { border-color: #434c72; color: var(--text); }
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+  margin-bottom: 70px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.card h3 { margin: 0 0 8px; font-size: 18px; }
+.card p { margin: 0; color: var(--muted); }
+
+.download {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 30px;
+  margin-bottom: 70px;
+}
+
+.download h2 { margin: 0 0 8px; }
+.download p { color: var(--muted); margin: 0 0 16px; }
+
+.footer {
+  color: var(--muted);
+  padding-bottom: 30px;
+}
